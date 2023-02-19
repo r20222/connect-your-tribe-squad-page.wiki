@@ -13,6 +13,21 @@ Bij het schetsen had ik het idee om te gaan filteren op hobby. Ik ben helaas ver
 
 Ik vond het heel lastig om te gaan beginnen met bouwen vanwege Node.js en Json. Dankzij de hulp van mijn klasgenoot heb ik Justus zijn voorbeeld in deze repository gezet zodat ik al een beetje een begin had van hoe het eruit kan komen te zien met de klas erin. Daarna ben ik alles gaan veranderen en heb een heleboel code verwijderd. Ik heb mijn layout uitgewerkt met onder andere flexbox, en had bij de code/design review alleen nog de mobile first versie gemaakt. Wat ik niet goed had gedaan is dat ik op de client-side heb gefilterd (de klas na een klik op de knop tevoorschijn getoverd), ik had dit moeten maken met een link naar deze bestanden. Ik vind dit nog echt heel erg moeilijk, en moet nog uitzoeken hoe ik dit voor elkaar krijg. Na alle feedback die ik heb gehad van mijn klasgenoten over het design heb ik besloten om het helemaal opnieuw te maken maar dit keer met grid. Daar ben ik nu nog mee bezig en het ziet er al beter uit dan met alleen flexbox.
 
+### Nieuwe sport.ejs pagina
+
+Ik heb een beetje gespiekt bij een klasgenoot hoe ik de data kan koppelen aan een nieuwe pagina. Dit heb ik in het index.js bestand toegevoegd met: 
+
+```ejs
+// Maak een route voor sport.ejs
+app.get('/sport', (request, response) => {
+  console.log(request.query.squad)
+
+  response.render('sport', data)
+})
+```
+
+Dit is bijna hetzelfde als in het voorbeeld, maar ik snapte maar niet waarom het niet werkte. Uiteindelijk kwam het gewoon omdat ik de locale server even opnieuw moest opstarten. Dit moet blijkbaar als je een verandering hebt toegepast in de index.js bestand.
+
 ## Integreren
 
 Het integreren heb ik net zo gedaan als met mijn visitekaartje, via cyclic.sh.
