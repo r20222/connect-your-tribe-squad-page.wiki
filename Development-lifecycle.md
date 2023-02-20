@@ -28,6 +28,110 @@ app.get('/sport', (request, response) => {
 
 Dit is bijna hetzelfde als in het voorbeeld, maar ik snapte maar niet waarom het niet werkte. Uiteindelijk kwam het gewoon omdat ik de locale server even opnieuw moest opstarten. Dit moet blijkbaar als je een verandering hebt toegepast in de index.js bestand.
 
+
+### Filteren op squad
+
+Omdat de hobbies nog niet beschikbaar zijn en ik toch wil oefenen met het filteren heb ik ervoor gekozen om tijdelijk even te filteren op squad.
+Om de verschillende squad data binnen te halen moest ik dit in index.js coderen. Bekijk de volgende code:
+
+```JS
+// data squad c voor sport (omdat ik niet kan filteren op hobby)
+const url = 'https://whois.fdnd.nl/api/v1/squad/squat-c-2022'
+const data = await fetch(url)
+  .then((response) => response.json())
+  .catch((error) => error)
+
+console.log(data)
+
+
+// data squad b voor gamen (omdat ik niet kan filteren op hobby)
+const urlB = 'https://whois.fdnd.nl/api/v1/squad/squad-b-2022'
+const dataB = await fetch(urlB)
+  .then((response) => response.json())
+  .catch((error) => error)
+
+  console.log(dataB)
+
+// data squad a voor muziek (omdat ik niet kan filteren op hobby)
+const urlA = 'https://whois.fdnd.nl/api/v1/squad/squad-a-2022'
+const dataA = await fetch(urlA)
+  .then((response) => response.json())
+  .catch((error) => error)
+
+  console.log(dataA)
+
+```
+In deze bovenstaande code heb ik een variabele naam voor de link waar de squad data in staat. Daaronder heb ik een variabele gedefinieerd die de data ophaald. Eerst lukte het niet en kreeg ik ook squad c bij gamen, ik snapte niet wat ik fout deed, maar had bij de code fetch(url) staan ipv fetch(urlB).
+
+Vervolgens heb ik ervoor gekozen om bijvoorbeeld de knop van gaming squad b te laten zijn. Om de opgehaalde data naar de pagina van gamen te laten gaan heb ik de volgende code geschreven:
+
+```JS
+app.get('/gamen', (request, response) => {
+  console.log(request.query.squad)
+
+  response.render('gamen', dataB)
+})
+```
+
+Door deze code kan je nu de leerlingen van de squads vinden door op de verschillende knoppen te drukken.
+
+
+### grid probleem
+
+Ik had bedacht om grid te gaan gebruiken om netjes de buttons met de tekst te laten uitlijnen, dit was gelukt maar ik ben veel te specifiek geweest met grid waardoor als je een knop aandrukt dat de data die ik binnenhaal heel gek in het grid komt te staan. De docent zegt dat ik veel te specifiek ben geweest. Bekijk de onderstaande code:
+
+```CSS
+main {  
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 0.3fr 0.4fr 0.4fr 1.5fr 1.5fr 1.5fr 0.2fr;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "FDND FDND"
+    "explanation explanation"
+    "chosen-hobby chosen-hobby"
+    "button-sport button-gaming"
+    "button-music button-social"
+    "button-read button-laptop"
+    ". .";
+}
+
+.FDND { grid-area: FDND; }
+
+.explanation { grid-area: explanation; }
+
+.chosen-hobby { grid-area: chosen-hobby; }
+
+.button-sport { grid-area: button-sport; }
+
+.button-gaming { grid-area: button-gaming; }
+
+.button-music { grid-area: button-music; }
+
+.button-social { grid-area: button-social; }
+
+.button-read { grid-area: button-read; }
+
+.button-laptop { grid-area: button-laptop; }
+
+```
+
+Door deze code pas ik eigenlijk op de hele main, grid toe. Dit is dus niet handig voor als er veranderingen op de pagina plaats gaan vinden. De docent heeft mij een codepen voorbeeld gegeven waarbij je dus een grid kan maken op deze manier:
+
+```CSS
+.wrapper {
+  display: grid;
+  grid-template-columns: 100px 100px 100px;
+  grid-gap: 10px;
+  background-color: #fff;
+  color: #444;
+
+}
+```
+
+bekijk de link naar codepen: [codepen](https://codepen.io/rachelandrew/pen/BNXyQa)
+
 ## Integreren
 
 Het integreren heb ik net zo gedaan als met mijn visitekaartje, via cyclic.sh.
