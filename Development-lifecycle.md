@@ -132,6 +132,20 @@ Door deze code pas ik eigenlijk op de hele main, grid toe. Dit is dus niet handi
 
 bekijk de link naar codepen: [codepen](https://codepen.io/rachelandrew/pen/BNXyQa)
 
+### mediaquery probleem
+
+Ik had een stom probleem waarbij de mediaquery niet werkte, en dit bleek uiteindelijk te liggen aan een spatie die ik erin had moeten zetten. bekijk de code hieronder:
+
+```CSS
+// Zo moet het niet:
+@media screen and(min-width: 375px){}
+```
+
+```CSS
+// Zo moet het wel:
+@media screen and (min-width: 375px){}
+```
+
 ## Integreren
 
 Het integreren heb ik net zo gedaan als met mijn visitekaartje, via cyclic.sh.
