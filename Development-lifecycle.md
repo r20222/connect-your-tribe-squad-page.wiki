@@ -146,6 +146,47 @@ Ik had een stom probleem waarbij de mediaquery niet werkte, en dit bleek uiteind
 @media screen and (min-width: 375px){}
 ```
 
+
+### Netjes uitlijnen van de tekst boven grid-buttons
+
+
+```CSS
+ main{
+      display: flex;
+      flex-direction: column;
+    }
+   .grid-container{
+    width: 80%;
+    justify-content: center;
+    align-self: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 1rem;
+  }
+```
+
+```CSS
+ .explanation{
+    color: white;
+    margin-left: 0rem;
+    margin-right: 0rem;
+    width:80%;
+    align-self:center;
+    justify-self: flex-start;
+  }
+
+  main > h3{
+    color: hotpink;
+    margin-left: 0rem;
+    width:80%;
+    align-self:center;
+    justify-self: flex-start;
+  }
+```
+
+In deze code is het belangrijk om te zien dat de main flexbox gebruikt en dat de grid-container grid gebruikt. De grid- container staat in het midden vanwege flexbox in de main. Ik heb de teksten uit kunnen lijnen met de grid-container door het dezelfde width te geven, en ze allebei in het midden te laten plaatsen.
+
+
 ## Integreren
 
 Het integreren heb ik net zo gedaan als met mijn visitekaartje, via cyclic.sh.
