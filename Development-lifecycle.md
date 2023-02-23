@@ -208,3 +208,5 @@ In deze code is het belangrijk om te zien dat de main flexbox gebruikt en dat de
 Het integreren heb ik net zo gedaan als met mijn visitekaartje, via cyclic.sh.
 
 ## Testen
+
+Bij het testen kwam ik wat problemen tegen zoals dat ik de mooie grid container alleen kreeg te zien bij squad C, later kwam ik er dankzij een klasgenoot achter dat ik een foutje had geschreven in de index.js. Dit heb ik opgelost en na de juiste class bij allemaal te hebben toegevoegd werkte het precies zoals ik wilde. Verder hebben we afgelopen vrijdag een design review gedaan, hier heb ik een aantal waardevolle tips gekregen waarvan ik de meeste heb verwerkt in mijn squadpage. Zoals het netjes laten uitlijnen van de tekst boven de buttons, de icons allemaal een zelfde grootte te geven, een mooi hover effect toe te voegen bij de buttons etc.
