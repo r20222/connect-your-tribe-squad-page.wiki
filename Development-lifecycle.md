@@ -132,6 +132,22 @@ Door deze code pas ik eigenlijk op de hele main, grid toe. Dit is dus niet handi
 
 bekijk de link naar codepen: [codepen](https://codepen.io/rachelandrew/pen/BNXyQa)
 
+Het is mij uiteindelijk gelukt om op deze manier een mooie goedwerkende grid te maken. Bekijk bijvoorbeeld de code hieronder voor de mobiele versie:
+
+```CSS
+.grid-container{
+  width: 100%;
+  margin-top: 2rem;
+  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  grid-gap: 1rem;
+}
+```
+
+In dit code voorbeeld geef ik met grid-template-columns: repeat(1, 1fr); aan dat ik 1 column wil die 1fr groot is. Hierdoor kreeg ik netjes de knoppen onder elkaar.
+
+
 ### mediaquery probleem
 
 Ik had een stom probleem waarbij de mediaquery niet werkte, en dit bleek uiteindelijk te liggen aan een spatie die ik erin had moeten zetten. bekijk de code hieronder:
