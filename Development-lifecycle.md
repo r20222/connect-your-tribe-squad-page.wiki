@@ -4,7 +4,13 @@ Bij het analyseren gingen we met onze squad eerst bedenken op wat voor soort din
 
 ## Ontwerpen
 
-Bij het schetsen had ik het idee om te gaan filteren op hobby. Ik ben helaas vergeten een breakdown schets te maken. Ik had namelijk heel veel zin om in Figma mijn schets uit te werken omdat ik meer wil oefenen met Figma. Bekijk hieronder wat ik heb uitgewerkt in Figma:
+Om ideeën te verkennen heb ik eerst wat ideeën geschetst:
+
+<img src="https://user-images.githubusercontent.com/101579892/230609227-53c867ef-f2cb-4b10-863d-d8fb2af17547.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/101579892/230609359-ddbdb391-ad76-4b1b-8ff5-9601a4c6b475.jpg" width="300">
+
+
+Bij het schetsen had ik het idee gekregen om te gaan filteren op hobby. Ik ben helaas vergeten een breakdown schets te maken. Ik had namelijk heel veel zin om in Figma mijn schets uit te werken omdat ik meer wil oefenen met Figma. Bekijk hieronder wat ik heb uitgewerkt in Figma:
 
 ![image](https://user-images.githubusercontent.com/101579892/219943586-67e92e04-7f03-45cf-b735-52f7a173d1cf.png)
 
